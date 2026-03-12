@@ -2,7 +2,8 @@ const version = '0.0.1';
 
 void main(List<String> arguments) {
   if (arguments.isEmpty) {
-    getHelp();
+    // getHelp();
+    print("Test");
   } else {
     if (arguments.length > 1) {
       var arg1 = arguments[0]; // Exemple -c
